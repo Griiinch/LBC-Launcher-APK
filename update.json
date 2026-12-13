@@ -2,6 +2,6 @@
   "versionCode": 65,
   "versionName": "3.1",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-3.1.apk",
-  "sha256": "88d4078f58656691181d0f77eaf7636dcd059213af001de1f728923ded8ec126",
+  "sha256": "a61575aedd654360979e98f07982dd6c9454938470d6df010632d9b501d7c1e2",
   "notes": "Mise à jour automatique : vérification toutes les heures et bouton dans Paramètres → Mise à jour.\nNouvel avatar de profil par défaut."
 }

@@ -6,7 +6,7 @@
 
 **Version 3.1** : [LBC-Launcher-3.1.apk](LBC-Launcher-3.1.apk)
 
-SHA-256 : `88d4078f58656691181d0f77eaf7636dcd059213af001de1f728923ded8ec126`
+SHA-256 : `a61575aedd654360979e98f07982dd6c9454938470d6df010632d9b501d7c1e2`
 
 ## Installer
 
