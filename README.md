@@ -4,9 +4,9 @@
 
 ## Télécharger
 
-**Version 3.1** : [LBC-Launcher-3.1.apk](LBC-Launcher-3.1.apk)
+**Version 3.2** : [LBC-Launcher-3.2.apk](LBC-Launcher-3.2.apk)
 
-SHA-256 : `a61575aedd654360979e98f07982dd6c9454938470d6df010632d9b501d7c1e2`
+SHA-256 : `3df223d660895f5ba1b5b857e8aa9c9e0ac16566a34486ed5948601e65bbfab4`
 
 ## Installer
 
