@@ -4,9 +4,9 @@
 
 ## Télécharger
 
-**Version 3.0** : [LBC-Launcher-3.0.apk](LBC-Launcher-3.0.apk)
+**Version 3.1** : [LBC-Launcher-3.1.apk](LBC-Launcher-3.1.apk)
 
-SHA-256 : `b5ff472fc9f911f3875ca8d751d3a3282f2e731cef1d6515cd8279184151ba36`
+SHA-256 : `88d4078f58656691181d0f77eaf7636dcd059213af001de1f728923ded8ec126`
 
 ## Installer
 
@@ -15,3 +15,8 @@ SHA-256 : `b5ff472fc9f911f3875ca8d751d3a3282f2e731cef1d6515cd8279184151ba36`
 3. Dans LBC Launcher : **Paramètres → Optimiser la TV → Launcher par défaut**.
 
 Les nouvelles versions s'installent par-dessus l'ancienne, sans perdre les réglages.
+
+## Mises à jour automatiques
+
+À partir de la 3.1, LBC Launcher lit [`update.json`](update.json) toutes les heures et propose la nouvelle version.
+Pour publier une version : ajoute l'APK ici, puis mets à jour `versionCode`, `versionName`, `apk`, `sha256` et `notes` dans `update.json`.
