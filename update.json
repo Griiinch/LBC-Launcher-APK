@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "4.7",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.7.apk",
-  "sha256": "f0ac5932f47995a00c8cac270aa51cf12bbde347babb70f6dceb91cef3025059",
-  "notes": "Musique AirPlay sur l’accueil, avec pochette et paroles fluides.\nÉcran de veille : grande horloge en couleurs, douze combinaisons.\nBouton Mise en veille dans le centre de contrôle.\nHalo des applications plus discret."
+  "versionCode": 77,
+  "versionName": "4.8",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.8.apk",
+  "sha256": "63bebf04b65a90aa8c56c7649aca0aea2e9d3a0e1429fb0f845abd75536b8443",
+  "notes": "Application optimisée : plus légère, moins de travail en continu.\nRetour à l’accueil sans relire les logos des applications.\nÀ propos : crédits à Apple et technologies utilisées."
 }
