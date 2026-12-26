@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "3.4",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-3.4.apk",
-  "sha256": "d1e79d9a56d93d08aed8b0b57af03f5e63ef6b8b77bf1bef88c65eff8df960f1",
-  "notes": "Retour à l’interface précédente (celle de la 3.3).\nL’accueil cinéma de la 4.0 est retiré."
+  "versionCode": 70,
+  "versionName": "4.1",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.1.apk",
+  "sha256": "a439b583f7504c1416badce89214d46705327d2a4c3bac73ff5c86930f897c77",
+  "notes": "Nouvel accueil style Apple TV avec la météo.\n12 thèmes de couleurs à la place des fonds d’écran.\nTous les menus en version claire et sombre.\n60 avatars 3D et nouveau menu avatar."
 }
