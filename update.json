@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "4.1",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.1.apk",
-  "sha256": "a439b583f7504c1416badce89214d46705327d2a4c3bac73ff5c86930f897c77",
-  "notes": "Nouvel accueil style Apple TV avec la météo.\n12 thèmes de couleurs à la place des fonds d’écran.\nTous les menus en version claire et sombre.\n60 avatars 3D et nouveau menu avatar."
+  "versionCode": 71,
+  "versionName": "4.2",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.2.apk",
+  "sha256": "b2b5e942280f29b1c4bd57673f8f2235af49d365544db64819f910537e1c63c2",
+  "notes": "Dock tout en bas de l’écran, sept applications par ligne.\nLes autres applications sont sur la page suivante.\nCarte de reprise de lecture plus haute."
 }
