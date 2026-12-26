@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "4.8",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.8.apk",
-  "sha256": "63bebf04b65a90aa8c56c7649aca0aea2e9d3a0e1429fb0f845abd75536b8443",
-  "notes": "Application optimisée : plus légère, moins de travail en continu.\nRetour à l’accueil sans relire les logos des applications.\nÀ propos : crédits à Apple et technologies utilisées."
+  "versionCode": 78,
+  "versionName": "4.9",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.apk",
+  "sha256": "981c5df3372e2e1337234aef1211781dfcba83b6cc8b056ba52ffc532753558f",
+  "notes": "Musique AirPlay : bouton pause ou reprendre, qui commande l’iPhone.\nNouveau menu contextuel dans le style de l’Apple TV.\nModifier l’écran d’accueil : l’application se déplace avec les quatre flèches."
 }
