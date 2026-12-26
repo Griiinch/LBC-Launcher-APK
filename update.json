@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "4.9",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.apk",
-  "sha256": "981c5df3372e2e1337234aef1211781dfcba83b6cc8b056ba52ffc532753558f",
-  "notes": "Musique AirPlay : bouton pause ou reprendre, qui commande l’iPhone.\nNouveau menu contextuel dans le style de l’Apple TV.\nModifier l’écran d’accueil : l’application se déplace avec les quatre flèches."
+  "versionCode": 79,
+  "versionName": "4.9.1",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.1.apk",
+  "sha256": "f577c1b802451040caf26476a1be70beca29119fc264eebc09a2107f71057cda",
+  "notes": "Ouvrir une application arrête la musique AirPlay et met l’iPhone en pause.\nTemps du lecteur corrigé : pause, reprise, avance et chanson suivante."
 }
