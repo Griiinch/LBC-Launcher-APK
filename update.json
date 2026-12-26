@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "4.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.0.apk",
-  "sha256": "49049ada6eedfa169c78ad5deeca825190353d676974147e2a4353a1a1ac8674",
-  "notes": "Nouvel accueil cinéma : image plein écran du programme sélectionné.\nNouveautés de LBC Player (films et séries) directement sur l’accueil.\nDock d’applications et menus plein écran au même style."
+  "versionCode": 69,
+  "versionName": "3.4",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-3.4.apk",
+  "sha256": "d1e79d9a56d93d08aed8b0b57af03f5e63ef6b8b77bf1bef88c65eff8df960f1",
+  "notes": "Retour à l’interface précédente (celle de la 3.3).\nL’accueil cinéma de la 4.0 est retiré."
 }
