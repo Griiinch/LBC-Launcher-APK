@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "4.5",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.5.apk",
-  "sha256": "be0564cf6d60ab8c612183b7b95337bb324898621029386cdd2004d2b53b6513",
-  "notes": "Nouveau logo argenté.\nParamètres mieux rangés.\nLes cartes de reprise de lecture défilent toutes seules, avec toutes les applications (à activer).\nMessages en style Apple.\nNouvel avatar Minimou."
+  "versionCode": 75,
+  "versionName": "4.6",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.6.apk",
+  "sha256": "3258b7f6c638a1a1d1e26148d589efc366c508ced52a7712040e39f334d8ee89",
+  "notes": "Applications : halo, cadre coloré et reflet à la sélection.\nReflet sur la carte de reprise à chaque changement.\nMode automatique : clair à 8 h 30, sombre au coucher du soleil.\nCentre de contrôle : ajouter un accessoire.\nMétéo plus compacte et logos clairs ou sombres."
 }
