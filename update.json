@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "4.6",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.6.apk",
-  "sha256": "3258b7f6c638a1a1d1e26148d589efc366c508ced52a7712040e39f334d8ee89",
-  "notes": "Applications : halo, cadre coloré et reflet à la sélection.\nReflet sur la carte de reprise à chaque changement.\nMode automatique : clair à 8 h 30, sombre au coucher du soleil.\nCentre de contrôle : ajouter un accessoire.\nMétéo plus compacte et logos clairs ou sombres."
+  "versionCode": 76,
+  "versionName": "4.7",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.7.apk",
+  "sha256": "f0ac5932f47995a00c8cac270aa51cf12bbde347babb70f6dceb91cef3025059",
+  "notes": "Musique AirPlay sur l’accueil, avec pochette et paroles fluides.\nÉcran de veille : grande horloge en couleurs, douze combinaisons.\nBouton Mise en veille dans le centre de contrôle.\nHalo des applications plus discret."
 }
