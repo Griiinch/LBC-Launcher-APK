@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "4.2",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.2.apk",
-  "sha256": "b2b5e942280f29b1c4bd57673f8f2235af49d365544db64819f910537e1c63c2",
-  "notes": "Dock tout en bas de l’écran, sept applications par ligne.\nLes autres applications sont sur la page suivante.\nCarte de reprise de lecture plus haute."
+  "versionCode": 73,
+  "versionName": "4.4",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.4.apk",
+  "sha256": "82f77063397e6126db8aeed3affc3f9c6f55eaab078af4793924df4e553d5301",
+  "notes": "Tous les menus en plein écran, dans le style d’Apple TV.\nCentre de contrôle refait, avec les mêmes options.\nSix nouveaux sons de clic.\nImages de reprise de lecture plus nettes."
 }
