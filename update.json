@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "5.2.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.2.0.apk",
-  "sha256": "b9e65667b68dc4b0baa53d6442adf5c16667f2a33b2cf9111cc0c289ff5713e0",
-  "notes": "Nouveau test de connexion LBC, aussi à la voix : « Teste ma connexion ».\nLBC Assistant répond sur les films et les acteurs : « Dernier film de Brad Pitt ? », « Qui joue dans Everest ? »"
+  "versionCode": 89,
+  "versionName": "5.2.1",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.2.1.apk",
+  "sha256": "012758e783d4e11cc54f84e8e485c4f1017231a403fd852da873106f990261d0",
+  "notes": "Tu peux répondre à LBC Assistant : « Qui joue dedans ? », « Et son âge ? », « Et demain ? ».\nFilms et acteurs : les plus récents d'abord, films à venir et dates de sortie.\nCorrection : le nom de l'acteur est mieux compris."
 }
