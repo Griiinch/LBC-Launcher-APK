@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "4.9.1",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.1.apk",
-  "sha256": "f577c1b802451040caf26476a1be70beca29119fc264eebc09a2107f71057cda",
-  "notes": "Ouvrir une application arrête la musique AirPlay et met l’iPhone en pause.\nTemps du lecteur corrigé : pause, reprise, avance et chanson suivante."
+  "versionCode": 80,
+  "versionName": "4.9.2",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.2.apk",
+  "sha256": "9860509ee546304f0a0a68ea366a34368750aff034005575d4c69bf1c6cd417e",
+  "notes": "Nouveau menu avatar : six LBCMoji et vingt emoji 3D.\nLes anciens avatars sont supprimés : chacun repart sur la photo par défaut, à changer dans les réglages."
 }
