@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "4.9.4",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.4.apk",
-  "sha256": "ff468b699011d466e71ee9988fcd0db9f42063625d3c59deb35fff617fa0ef29",
-  "notes": "Nouveau menu météo en plein écran avec icônes en relief.\nÉcran de veille : météo, musique AirPlay et mode nuit de 0 h à 6 h."
+  "versionCode": 83,
+  "versionName": "4.9.5",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.5.apk",
+  "sha256": "d6ad4d5ec59da2ca3ae846f9427e11d2bc0a5754e1a183ba234afda6d4a92d68",
+  "notes": "Accueil : AirPlay activé et « Pas d’internet » à côté de l’heure.\nCentre de contrôle : batterie de la télécommande, mise en veille déplacée."
 }
