@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "4.9.3",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.3.apk",
-  "sha256": "6c289e809ffcbbe9852c8a0ceac3bcd6bba3834bd4cffbabf4cef7052450c37b",
-  "notes": "Trois nouveaux LBCMoji : Pomie, Pomiesta et Tontoche.\nNouveau menu avatar avec neuf LBCMoji et vingt emoji 3D."
+  "versionCode": 82,
+  "versionName": "4.9.4",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.4.apk",
+  "sha256": "ff468b699011d466e71ee9988fcd0db9f42063625d3c59deb35fff617fa0ef29",
+  "notes": "Nouveau menu météo en plein écran avec icônes en relief.\nÉcran de veille : météo, musique AirPlay et mode nuit de 0 h à 6 h."
 }
