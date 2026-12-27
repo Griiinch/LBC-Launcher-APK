@@ -7,9 +7,9 @@
 **Lien fixe (toujours la dernière version)** : [LBC-Launcher.apk](LBC-Launcher.apk)
 `https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher.apk`
 
-**Version 4.9.2** : [LBC-Launcher-4.9.2.apk](LBC-Launcher-4.9.2.apk)
+**Version 4.9.3** : [LBC-Launcher-4.9.3.apk](LBC-Launcher-4.9.3.apk)
 
-SHA-256 : `9860509ee546304f0a0a68ea366a34368750aff034005575d4c69bf1c6cd417e`
+SHA-256 : `6c289e809ffcbbe9852c8a0ceac3bcd6bba3834bd4cffbabf4cef7052450c37b`
 
 ## Installer
 
