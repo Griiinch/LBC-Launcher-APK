@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "5.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.0.apk",
-  "sha256": "f4abdba8e03b5e7b409cc41cf6d7a66a7c9221610baf795c0930f0e720a17400",
-  "notes": "Profils : « Qui regarde ? » au démarrage et au rallumage, avec avatar, thème et applications pour chacun.\nAccueil : alerte pluie à côté de la météo.\nNotification quand la batterie de la télécommande est faible."
+  "versionCode": 85,
+  "versionName": "5.0.1",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.0.1.apk",
+  "sha256": "95b465182282f1c2a1cdd1d0bdd9161d075d95eb907cdae2a12a3e0f48b54624",
+  "notes": "Recherche de mise à jour réparée.\nCentre de contrôle : bouton Éteindre.\nAccueil : casque, clavier, souris ou manette connectés affichés à côté de l’heure.\nReprendre la lecture : cartes plus calmes. Avatars plus nets."
 }
