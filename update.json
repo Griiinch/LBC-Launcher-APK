@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "5.1.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.1.0.apk",
-  "sha256": "9181a3f6f8b6a4db0b55a56db0763447895b8adc9f04c34efca41d65d6c19f40",
-  "notes": "Nouveau : LBC Assistant, à activer dans Paramètres.\nAppuie sur le micro et parle : apps, météo, son, veille, extinction…\nAnimation avec le logo LBC et réponses à voix haute.\n13 voix au choix, Pierre par défaut."
+  "versionCode": 88,
+  "versionName": "5.2.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.2.0.apk",
+  "sha256": "b9e65667b68dc4b0baa53d6442adf5c16667f2a33b2cf9111cc0c289ff5713e0",
+  "notes": "Nouveau test de connexion LBC, aussi à la voix : « Teste ma connexion ».\nLBC Assistant répond sur les films et les acteurs : « Dernier film de Brad Pitt ? », « Qui joue dans Everest ? »"
 }
