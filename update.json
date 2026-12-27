@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "4.9.5",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-4.9.5.apk",
-  "sha256": "d6ad4d5ec59da2ca3ae846f9427e11d2bc0a5754e1a183ba234afda6d4a92d68",
-  "notes": "Accueil : AirPlay activé et « Pas d’internet » à côté de l’heure.\nCentre de contrôle : batterie de la télécommande, mise en veille déplacée."
+  "versionCode": 84,
+  "versionName": "5.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.0.apk",
+  "sha256": "f4abdba8e03b5e7b409cc41cf6d7a66a7c9221610baf795c0930f0e720a17400",
+  "notes": "Profils : « Qui regarde ? » au démarrage et au rallumage, avec avatar, thème et applications pour chacun.\nAccueil : alerte pluie à côté de la météo.\nNotification quand la batterie de la télécommande est faible."
 }
