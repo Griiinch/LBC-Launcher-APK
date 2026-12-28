@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "5.2.1",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.2.1.apk",
-  "sha256": "012758e783d4e11cc54f84e8e485c4f1017231a403fd852da873106f990261d0",
-  "notes": "Tu peux répondre à LBC Assistant : « Qui joue dedans ? », « Et son âge ? », « Et demain ? ».\nFilms et acteurs : les plus récents d'abord, films à venir et dates de sortie.\nCorrection : le nom de l'acteur est mieux compris."
+  "versionCode": 90,
+  "versionName": "5.3.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.0.apk",
+  "sha256": "b3dd840e2788753e7b75d8581cbf5455235000ddae3b2014a8a65454d43b6c42",
+  "notes": "« Mets Lupin », « Mets TF1 » : LBC Assistant lance LBC Player (2.9.0).\n« Je regarde quoi ce soir ? » : trois idées selon ce que tu as regardé.\n« Rappelle-moi dans 20 minutes… », même pendant un film.\nLBC Assistant s'ouvre au-dessus de toutes les applications."
 }
