@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "5.3.1",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.1.apk",
-  "sha256": "bec6a316ab264daf46a09ad8dac48dab29d6d826f3e3de0d89c620ef5821aece",
-  "notes": "« Mets Lupin sur Netflix » : ouvre le titre dans Netflix, Disney+, Prime Video ou Apple TV.\n« Où regarder… » : LBC Player répond même si Wikipédia est occupé.\nMets aussi à jour LBC Player (2.9.1) pour lancer tes films à la voix."
+  "versionCode": 92,
+  "versionName": "5.3.2",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.2.apk",
+  "sha256": "44b8110647665f2b387506e945e1c9bcb559bcf316476a5cbdf3d878fac1eb92",
+  "notes": "Musique AirPlay : avec le thème adaptatif, le fond de l'accueil prend les couleurs du lecteur."
 }
