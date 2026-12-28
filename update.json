@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "5.3.3",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.3.apk",
-  "sha256": "5763771eb2e74e99ff708fc380c042eafa7af1e13059323e928f01a5038381f0",
-  "notes": "Recopie d'écran : l'image s'affiche au lieu d'un écran noir, et en plein écran. OK pour voir l'image entière."
+  "versionCode": 94,
+  "versionName": "5.3.4",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.4.apk",
+  "sha256": "7e36e2908f08919debcb97a58adee9d83aebea3e89227764eb7a674883531dc8",
+  "notes": "Écran de veille dans toutes les applications : film en pause ou menu laissé ouvert, l'horloge s'affiche au lieu d'éteindre la TV. Jamais pendant un film."
 }
