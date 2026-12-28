@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "5.3.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.0.apk",
-  "sha256": "b3dd840e2788753e7b75d8581cbf5455235000ddae3b2014a8a65454d43b6c42",
-  "notes": "« Mets Lupin », « Mets TF1 » : LBC Assistant lance LBC Player (2.9.0).\n« Je regarde quoi ce soir ? » : trois idées selon ce que tu as regardé.\n« Rappelle-moi dans 20 minutes… », même pendant un film.\nLBC Assistant s'ouvre au-dessus de toutes les applications."
+  "versionCode": 91,
+  "versionName": "5.3.1",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.1.apk",
+  "sha256": "bec6a316ab264daf46a09ad8dac48dab29d6d826f3e3de0d89c620ef5821aece",
+  "notes": "« Mets Lupin sur Netflix » : ouvre le titre dans Netflix, Disney+, Prime Video ou Apple TV.\n« Où regarder… » : LBC Player répond même si Wikipédia est occupé.\nMets aussi à jour LBC Player (2.9.1) pour lancer tes films à la voix."
 }
