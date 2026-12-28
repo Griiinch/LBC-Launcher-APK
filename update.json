@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "5.3.2",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.2.apk",
-  "sha256": "44b8110647665f2b387506e945e1c9bcb559bcf316476a5cbdf3d878fac1eb92",
-  "notes": "Musique AirPlay : avec le thème adaptatif, le fond de l'accueil prend les couleurs du lecteur."
+  "versionCode": 93,
+  "versionName": "5.3.3",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.3.apk",
+  "sha256": "5763771eb2e74e99ff708fc380c042eafa7af1e13059323e928f01a5038381f0",
+  "notes": "Recopie d'écran : l'image s'affiche au lieu d'un écran noir, et en plein écran. OK pour voir l'image entière."
 }
