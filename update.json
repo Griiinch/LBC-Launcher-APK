@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "5.3.4",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.4.apk",
-  "sha256": "7e36e2908f08919debcb97a58adee9d83aebea3e89227764eb7a674883531dc8",
-  "notes": "Écran de veille dans toutes les applications : film en pause ou menu laissé ouvert, l'horloge s'affiche au lieu d'éteindre la TV. Jamais pendant un film."
+  "versionCode": 95,
+  "versionName": "5.3.5",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.5.apk",
+  "sha256": "34e85f26b95d936a0ad5ffc33e590e204d9c46806a225c0f550b1780f126a7fe",
+  "notes": "Nouveau : le style de l'accueil au choix, Tablette, Rond ou Carré (Paramètres › Affichage). Le dock rétrécit et reste centré quand il y a peu d'applis. Et demande à LBC Assistant qui est son maître !"
 }
