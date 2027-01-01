@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "5.3.9",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.9.apk",
-  "sha256": "6ea6bcd3203bb89ee8b4cdf8d236abca58e3f9361311387614929fc8ceefb631",
-  "notes": "AirPlay amélioré : son plus régulier en recopie d'écran et en musique, connexion qui suit les changements de réseau, et recopie affichée par-dessus les autres applications."
+  "versionCode": 100,
+  "versionName": "5.4.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.4.0.apk",
+  "sha256": "9ceb64adce8ac30cd20d4e296780799b8e9b4dac909d3a9709de98b2c92302a7",
+  "notes": "Télécommande iPhone : commande la TV depuis le Centre de contrôle (à activer dans Paramètres, AirPlay et réseau).\nAirPods : ouvre leur boîte près de la TV pour les connecter, avec le modèle et la batterie.\nAirPods connectés : batterie à côté de l’heure.\nAirPlay : la TV s’appelle maintenant LBC Launcher."
 }
