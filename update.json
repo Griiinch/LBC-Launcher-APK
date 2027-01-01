@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "5.3.8",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.8.apk",
-  "sha256": "09c09cfe91b07095a22df19de54efc9fa86ac405c48960dcaab8458f5c768f66",
-  "notes": "Recopie d'écran : le son ne se coupe plus quand tu changes d'application sur ton téléphone, que tu mets en pause ou que tu avances dans une vidéo."
+  "versionCode": 99,
+  "versionName": "5.3.9",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.3.9.apk",
+  "sha256": "6ea6bcd3203bb89ee8b4cdf8d236abca58e3f9361311387614929fc8ceefb631",
+  "notes": "AirPlay amélioré : son plus régulier en recopie d'écran et en musique, connexion qui suit les changements de réseau, et recopie affichée par-dessus les autres applications."
 }
