@@ -7,9 +7,9 @@
 **Lien fixe (toujours la dernière version)** : [LBC-Launcher.apk](LBC-Launcher.apk)
 `https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher.apk`
 
-**Version 5.6.0** : [LBC-Launcher-5.6.0.apk](LBC-Launcher-5.6.0.apk)
+**Version 5.7.0** : [LBC-Launcher-5.7.0.apk](LBC-Launcher-5.7.0.apk)
 
-SHA-256 : `baad9dbd429d032dacd9204ab85211e3789bde34b6c739edf50084f9f6d712fe`
+SHA-256 : `09fda536f6b0d8468a1d186ef00f4e4b7aa79c15cefc4f981b873eaddb7132d2`
 
 ## Installer
 

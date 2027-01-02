@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "5.6.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.6.0.apk",
-  "sha256": "baad9dbd429d032dacd9204ab85211e3789bde34b6c739edf50084f9f6d712fe",
-  "notes": "Apple Music arrive dans le dock : le lecteur officiel d’Apple, commandé avec les flèches.\nConnexion sur la page d’Apple. Sans abonnement, des extraits de 30 secondes.\nPetit lecteur dans l’app, grand lecteur avec pochette et avance dans le titre.\nLa musique continue sur l’accueil, avec précédent, pause, suivant et une croix pour l’arrêter.\n« Ouvre Apple Music », « pause », « suivant » avec LBC Assistant.\n« Paramètres » devient « Réglages ».\nNouvel onglet Launcher : toutes les autorisations en un clic, applications inutiles et nettoyage.\nWidget météo en verre par défaut ; couleur du ciel au choix dans Apparence."
+  "versionCode": 104,
+  "versionName": "5.7.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.7.0.apk",
+  "sha256": "09fda536f6b0d8468a1d186ef00f4e4b7aa79c15cefc4f981b873eaddb7132d2",
+  "notes": "Liquid Glass partout : dock, widgets, centre de contrôle, menus et notifications.\nLes bords du verre brillent et plient ce qu’il y a derrière.\nLe dock prend la lumière de l’image affichée au-dessus.\nNouveau réglage dans Écran d’accueil, Liquid Glass : de Transparent à Teinté, avec un aperçu.\n« Ouvre Liquid Glass » avec LBC Assistant."
 }
