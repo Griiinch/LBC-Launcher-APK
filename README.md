@@ -7,15 +7,15 @@
 **Lien fixe (toujours la dernière version)** : [LBC-Launcher.apk](LBC-Launcher.apk)
 `https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher.apk`
 
-**Version 5.5.0** : [LBC-Launcher-5.5.0.apk](LBC-Launcher-5.5.0.apk)
+**Version 5.6.0** : [LBC-Launcher-5.6.0.apk](LBC-Launcher-5.6.0.apk)
 
-SHA-256 : `9181a3f6f8b6a4db0b55a56db0763447895b8adc9f04c34efca41d65d6c19f40`
+SHA-256 : `baad9dbd429d032dacd9204ab85211e3789bde34b6c739edf50084f9f6d712fe`
 
 ## Installer
 
 1. Copie l'APK sur la TV (clé USB, ou une app comme *Send Files to TV* / *Downloader*).
 2. Ouvre-le avec un gestionnaire de fichiers et autorise l'installation d'applications inconnues si la TV le demande.
-3. Dans LBC Launcher : **Paramètres → Optimiser la TV → Launcher par défaut**.
+3. Dans LBC Launcher : **Réglages → Launcher → Launcher par défaut**.
 
 Les nouvelles versions s'installent par-dessus l'ancienne, sans perdre les réglages.
 
