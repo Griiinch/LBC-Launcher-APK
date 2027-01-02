@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "5.4.0",
-  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.4.0.apk",
-  "sha256": "9ceb64adce8ac30cd20d4e296780799b8e9b4dac909d3a9709de98b2c92302a7",
-  "notes": "Télécommande iPhone : commande la TV depuis le Centre de contrôle (à activer dans Paramètres, AirPlay et réseau).\nAirPods : ouvre leur boîte près de la TV pour les connecter, avec le modèle et la batterie.\nAirPods connectés : batterie à côté de l’heure.\nAirPlay : la TV s’appelle maintenant LBC Launcher."
+  "versionCode": 102,
+  "versionName": "5.5.0",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Launcher-APK/main/LBC-Launcher-5.5.0.apk",
+  "sha256": "942041074c87c17889dd3bd847e695214f30396c8c1ee4f867c42fa45882dc59",
+  "notes": "Paramètres : ceux de la TV et ceux de LBC réunis au même endroit.\nNouvelles apps : Réglages, et Safari avec plusieurs pages, un bloqueur de pubs et des protections.\nMétéo refaite : ciel animé, 9 jours, vent, UV, soleil. Le widget prend la couleur du ciel.\nClavier Apple TV avec micro pour dicter (à activer dans Paramètres, Général, Clavier).\nLBC Assistant : plus de 60 nouvelles demandes, et la recherche d’apps sur le Play Store.\nMusique : une croix pour arrêter la lecture.\nAirPods retirés."
 }
